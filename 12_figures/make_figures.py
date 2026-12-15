@@ -250,7 +250,7 @@ def fig3():
         ax.tick_params(length=0)
         ax.set_xlabel(f"{lab} chromosome", fontsize=6.5)
         ax.set_box_aspect(1)
-        ax.text(0.0, 1.03, "ABC"[k], transform=ax.transAxes, fontsize=8, fontweight="bold", va="bottom")
+        ax.text(0.0, 1.03, "abc"[k], transform=ax.transAxes, fontsize=8, fontweight="bold", va="bottom")
     axes[0].set_ylabel("'Ouro Negro' chromosome", fontsize=6.5)
     axes[2].legend(handles=[Line2D([], [], color=FWD, lw=1.2, label="Forward"),
                             Line2D([], [], color=REV, lw=1.2, label="Reverse")],

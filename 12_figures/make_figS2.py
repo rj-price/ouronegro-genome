@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Supplementary Figure S2: the GenomeScope2 linear plots of the haploid (p = 1) and
-diploid (p = 2) models side by side, as panels A and B.
+diploid (p = 2) models side by side, as panels a and b.
 
 The two panels are the plots GenomeScope wrote; this script only trims their white
 margins and places them side by side with panel letters.
@@ -19,8 +19,8 @@ import numpy as np
 
 P = Path(__file__).resolve().parents[2]
 PANELS = [
-    ("A", P / "qc_combined_full/genomescope2_p1/OuroNegro_linear_plot.png"),
-    ("B", P / "qc_combined_full/genomescope2_p2/OuroNegro_linear_plot.png"),
+    ("a", P / "qc_combined_full/genomescope2_p1/OuroNegro_linear_plot.png"),
+    ("b", P / "qc_combined_full/genomescope2_p2/OuroNegro_linear_plot.png"),
 ]
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent / "out/FigS2_genomescope_p1_p2.png"
 DPI = 300

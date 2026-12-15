@@ -148,7 +148,8 @@ Run in this order:
 | Script | What it does |
 |---|---|
 | `run_figures.sh`, `hic_to_v1.py`, `make_figures.py` | Fig. 1 (Hi-C contact map moved from the YaHS scaffolds to v1 coordinates, 500 kb bins), Fig. 2 (chromosome overview) and Fig. 3 (dot plots). |
-| `make_figS2.py` | Fig. S2, the GenomeScope2 haploid (p = 1) and diploid (p = 2) linear plots side by side as panels A and B. |
+| `make_fig4.py` | Fig. 4, the disease resistance region on chromosome Pv04: the marker-defined *Co-3^4*/*Phg-3* and *Ur-14* intervals with NLR loci, genes and khipu satellite arrays, and the order of the Valentini et al. (2017) markers in 'Ouro Negro' against G19833 v2.0. |
+| `make_figS2.py` | Fig. S2, the GenomeScope2 haploid (p = 1) and diploid (p = 2) linear plots side by side as panels a and b. |
 | `run_figS3.sh` | Fig. S3, MerquryFK copy-number spectrum (x-axis cut at 200). |
 | `make_figS4.py` | Fig. S4 and the read-depth numbers in the text. |
 
