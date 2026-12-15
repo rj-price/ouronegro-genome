@@ -167,7 +167,7 @@ def panel_a(ax, mk, nlr, gn, kp):
                   y_tick=1.91, y_elbow=1.66, y_text=1.56, lo=lo, hi=hi, gap=0.082e6)
 
     ax.set_xlim(lo, hi)
-    ax.set_ylim(0.40, 4.30)
+    ax.set_ylim(-0.10, 4.30)
     ticks = [0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8]
     ax.set_xticks([x * 1e6 for x in ticks])
     ax.set_xticklabels([f"{x:.1f}" for x in ticks])
@@ -235,9 +235,9 @@ def panel_b(ax, mk):
 
 def main():
     mk, nlr, gn, kp = markers(), nlr_loci(), genes(), khipu()
-    fig = plt.figure(figsize=(7.0, 5.2))
-    ax_a = fig.add_axes([0.135, 0.545, 0.845, 0.385])
-    ax_b = fig.add_axes([0.135, 0.135, 0.845, 0.245])
+    fig = plt.figure(figsize=(7.0, 5.5))
+    ax_a = fig.add_axes([0.135, 0.520, 0.845, 0.410])
+    ax_b = fig.add_axes([0.135, 0.130, 0.845, 0.232])
     panel_a(ax_a, mk, nlr, gn, kp)
     panel_b(ax_b, mk)
 
