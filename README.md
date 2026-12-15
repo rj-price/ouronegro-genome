@@ -114,7 +114,7 @@ Run in this order:
 
 | Script | What it does |
 |---|---|
-| `run_abinitio.sh` | Helixer 0.3.7 (land_plant), Tiberius 2.0.7 (angiosperms), ANNEVO 2.3.2 (Magnoliopsida) and OrionGeno v2026.4.17 (plants) on the unmasked assembly. |
+| `run_abinitio.sh` | Helixer 0.3.7 (land_plant), Tiberius 2.0.7 (angiosperms), ANNEVO 2.3.3 (Magnoliopsida) and OrionGeno v2026.4.17 (plants) on the unmasked assembly. |
 | `busco_abinitio.sh` | Protein BUSCO (fabales_odb12) for each ab initio set. |
 | `nlr_overlap.py` | Counts NLR-Annotator loci covered (≥ 50%) by one gene of each gene set. |
 | `braker3/run_hisat2.sh`, `braker3/hisat2_gruff.sh` | HISAT2 2.2.1 (`--dta`) alignment of the RNA-seq to the soft-masked assembly, sorted and indexed with samtools. |
@@ -172,7 +172,7 @@ Fig. S1 comes from `01_reads_kmers/summarise.py`.
 | Quality control | BUSCO 6.1.0 (fabales_odb12), MerquryFK 1.2, FastK 1.2, gfastats 1.3.11, FCS-GX (January 2023 database), FCS-adaptor 0.5.5, minimap2 2.30, SAMtools 1.25, mosdepth 0.3.14, tidk 0.2.65, BLAST+ |
 | Organelles | oatk 1.0, Liftoff 1.6.3, minimap2 |
 | Repeats and satellites | EarlGrey 6.3.1, Tandem Repeats Finder 4.10.0rc2, BLAST+, pb-CpG-tools 3.0.0, barrnap 0.9 |
-| Genes | Helixer 0.3.7, Tiberius 2.0.7, ANNEVO 2.3.2, OrionGeno v2026.4.17, BRAKER3 3.0.8, HISAT2 2.2.1, SAMtools, AGAT 1.4.2 (1.4.1 for the BRAKER3 clean-up), EVidenceModeler 2.1.0, gffread, HMMER 3.4 (Pfam 35) |
+| Genes | Helixer 0.3.7, Tiberius 2.0.7, ANNEVO 2.3.3, OrionGeno v2026.4.17, BRAKER3 3.0.8, HISAT2 2.2.1, SAMtools, AGAT 1.4.2 (1.4.1 for the BRAKER3 clean-up), EVidenceModeler 2.1.0, gffread, HMMER 3.4 (Pfam 35) |
 | Function | InterProScan 6.0.3.0, InterPro 111.0 |
 | NLRs | NLR-Annotator v2.1b, miniprot, BLASTn 2.16.0 |
 | Figures | Python 3, Matplotlib 3.10, pandas, NumPy, h5py |
