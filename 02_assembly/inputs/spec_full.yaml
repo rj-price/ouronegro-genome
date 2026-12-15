@@ -1,0 +1,17 @@
+# Inbred, homozygous line (GenomeScope2 het 0-0.5%): one collapsed primary, no purging, no phasing.
+# -l0 disables hifiasm's duplicate purging, as hifiasm recommends for inbred samples.
+# long_read_1n_coverage only feeds purge_dups/oatk cutoffs (both off) but must be set; it also
+# stops the pipeline's own GenomeScope2 mis-fitting the single homozygous peak.
+# ~47x pooled read coverage (full 2025 + 2026) = 23x per haplotype in the pipeline's diploid convention.
+- id: OuroNegro.hifiasm_l0
+  assembler: "hifiasm"
+  long_read_dataset: OuroNegro
+  long_read_platform: "pacbio_hifi"
+  long_read_1n_coverage: 23
+  hic_dataset: OuroNegro
+  phased_assembly: false
+  purge: false
+  scaffold: true
+  hifiasm_arguments: "-l0"
+  find_mito: false
+  find_plastid: false

@@ -1,0 +1,11 @@
+# Both HiFi runs pooled as one dataset: k-mer QC shows one homozygous genotype (qc_combined).
+- id: OuroNegro
+  platform: pacbio_hifi
+  reads:
+    # Full 2025 run, converted from the provider BAM (scripts/bam2fq_2025.sh).
+    - /mnt/shared/scratch/jnprice/private/ouronegro/raw_2025_full/m84105_251006_115952_s1.hifi.fastq.gz
+    - /mnt/shared/scratch/jnprice/private/ouronegro/raw_2026/SDahale_S1.fastq.gz
+- id: OuroNegro
+  platform: illumina_hic
+  reads:
+    - /mnt/shared/scratch/jnprice/private/ouronegro/assembly_trial/hic_cram/OuroNegro_hic.cram
