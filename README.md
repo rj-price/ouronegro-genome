@@ -185,7 +185,8 @@ Fig. S1 comes from `01_reads_kmers/summarise.py`.
 
 ## Licence
 
-[TODO: choose a licence, for example MIT, and add a LICENSE file. The files in `rust-assembler-nf/` keep that pipeline's MIT licence.]
+MIT licence, in `LICENSE`. The files in `rust-assembler-nf/` keep that pipeline's own MIT licence, in
+`rust-assembler-nf/LICENSE`.
 
 ## Citation
 
