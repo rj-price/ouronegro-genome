@@ -1,6 +1,6 @@
 # Ouro Negro genome analysis scripts
 
-Scripts used for the genome report "A chromosome-scale genome assembly of the Brazilian black bean (*Phaseolus vulgaris* L.) cultivar 'Ouro Negro'" ([TODO: authors, journal, year, DOI]).
+Scripts used for the genome report "A chromosome-scale genome assembly of the disease-resistant common bean (*Phaseolus vulgaris* L.) cultivar 'Ouro Negro'".
 
 The scripts cover read QC, assembly, curation, quality control, repeat, centromere and gene annotation, functional annotation, NLR identification, organelle genomes, figures and the GenBank submission files. 
 
@@ -10,7 +10,7 @@ The scripts cover read QC, assembly, curation, quality control, repeat, centrome
 |---|---|
 | PacBio HiFi reads (2025 and 2026 Revio runs) | SRA SRR42102499, SRR42102498 (BioSample SAMN65867338) |
 | Hi-C reads | SRA SRR42102497 (BioSample SAMN65867339) |
-| Nuclear assembly and gene annotation | GenBank, BioProject PRJNA1570930, WGS [ACC: WGS accession] |
+| Nuclear assembly and gene annotation | GenBank, BioProject PRJNA1570930, WGS [**TODO: WGS accession**] |
 | Chloroplast and mitochondrial genomes | GenBank QB421234 and QB429363 |
 | Gene models, proteins, CDS, InterProScan results, repeat library and annotation, centromere, satellite and telomere calls, CpG methylation | Zenodo (10.5281/zenodo.25233078) |
 
@@ -173,7 +173,7 @@ Fig. S1 comes from `01_reads_kmers/summarise.py`.
 | Quality control | BUSCO 6.1.0 (fabales_odb12), MerquryFK 1.2, FastK 1.2, gfastats 1.3.11, FCS-GX (January 2023 database), FCS-adaptor 0.5.5, minimap2 2.30, SAMtools 1.25, mosdepth 0.3.14, tidk 0.2.65, BLAST+ |
 | Organelles | oatk 1.0, Liftoff 1.6.3, minimap2 |
 | Repeats and satellites | EarlGrey 6.3.1, Tandem Repeats Finder 4.10.0rc2, BLAST+, pb-CpG-tools 3.0.0, barrnap 0.9 |
-| Genes | Helixer 0.3.7, Tiberius 2.0.7, ANNEVO 2.3.3, OrionGeno v2026.4.17, BRAKER3 3.0.8, HISAT2 2.2.1, SAMtools, AGAT 1.4.2 (1.4.1 for the BRAKER3 clean-up), EVidenceModeler 2.1.0, gffread, HMMER 3.4 (Pfam 35) |
+| Genes | Helixer 0.3.7, Tiberius 2.0.7, ANNEVO 2.3.3, OrionGeno v2026.4.17, BRAKER3 3.0.8, HISAT2 2.2.1, SAMtools, AGAT 1.4.2, EVidenceModeler 2.1.0, gffread, HMMER 3.4 (Pfam 35) |
 | Function | InterProScan 6.0.3.0, InterPro 111.0 |
 | NLRs | NLR-Annotator v2.1b, miniprot, BLASTn 2.16.0 |
 | Figures | Python 3, Matplotlib 3.10, pandas, NumPy, h5py |
@@ -191,4 +191,4 @@ MIT licence, in `LICENSE`. The files in `rust-assembler-nf/` keep that pipeline'
 
 ## Citation
 
-[TODO: cite the paper, and the Zenodo DOI of this repository once archived.]
+[**TODO: cite the paper**]
