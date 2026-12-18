@@ -28,15 +28,19 @@ authors:
   - family-names: Webb
     given-names: Anne
     affiliation: Crop Improvement, Niab, Cambridge, UK
+    orcid: https://orcid.org/0000-0001-8263-1997
   - family-names: McAdam
     given-names: Simon
     affiliation: Crop Improvement, Niab, Cambridge, UK
+    orcid: https://orcid.org/0009-0005-5975-0281
   - family-names: Wood
     given-names: Thomas
     affiliation: Crop Improvement, Niab, Cambridge, UK
+    orcid: https://orcid.org/0000-0002-4637-9955
   - family-names: Kanyuka
     given-names: Kostya
     affiliation: Crop Improvement, Niab, Cambridge, UK
+    orcid: https://orcid.org/0000-0001-6324-4123
 keywords:
   - Phaseolus vulgaris
   - common bean
