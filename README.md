@@ -192,3 +192,8 @@ MIT licence, in `LICENSE`. The files in `rust-assembler-nf/` keep that pipeline'
 ## Citation
 
 [**TODO: cite the paper**]
+
+This repository is archived on Zenodo; cite the concept DOI [**TODO: Zenodo concept DOI**], which always resolves to the latest release.
+
+Author and licence metadata for the archive are in `CITATION.cff` and `.zenodo.json`.
+

@@ -1,0 +1,52 @@
+{
+  "upload_type": "software",
+  "title": "Analysis scripts for the chromosome-scale genome assembly of Phaseolus vulgaris 'Ouro Negro'",
+  "description": "<p>Scripts used for the genome report of the disease-resistant common bean (<i>Phaseolus vulgaris</i> L.) cultivar 'Ouro Negro': read QC, assembly, curation, quality control, repeat, centromere and gene annotation, functional annotation, NLR identification, organelle genomes, figures and the GenBank submission files.</p>",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Price, R. Jordan",
+      "affiliation": "Crop Improvement, Niab, Cambridge, UK",
+      "orcid": "0000-0003-0930-3246"
+    },
+    {
+      "name": "Dahale, Shraddha",
+      "affiliation": "Crop Improvement, Niab, Cambridge, UK",
+      "orcid": "0000-0001-8458-3984"
+    },
+    {
+      "name": "Webb, Anne",
+      "affiliation": "Crop Improvement, Niab, Cambridge, UK"
+    },
+    {
+      "name": "McAdam, Simon",
+      "affiliation": "Crop Improvement, Niab, Cambridge, UK"
+    },
+    {
+      "name": "Wood, Thomas",
+      "affiliation": "Crop Improvement, Niab, Cambridge, UK"
+    },
+    {
+      "name": "Kanyuka, Kostya",
+      "affiliation": "Crop Improvement, Niab, Cambridge, UK"
+    }
+  ],
+  "keywords": [
+    "Phaseolus vulgaris",
+    "common bean",
+    "genome assembly",
+    "PacBio HiFi",
+    "Hi-C",
+    "NLR",
+    "disease resistance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25233078",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}
